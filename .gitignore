@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+
+# Env / local
+.env
+.env.local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models / runtime files (downloaded at first run)
+src-tauri/models/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
